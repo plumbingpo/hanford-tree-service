@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hanfordtreeservices.com/sitemap.xml
